@@ -1,0 +1,11 @@
+{
+  "name": "frc-inkworks",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Extensible fusion-device explainers built with Inkworks",
+  "scripts": {
+    "start": "python serve.py 9081",
+    "test": "node --test tests/core/*.test.mjs tests/devices/*.test.mjs"
+  }
+}

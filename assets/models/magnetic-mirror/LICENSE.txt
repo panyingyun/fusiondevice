@@ -1,0 +1,5 @@
+SPDX-License-Identifier: CC0-1.0
+
+Original educational CAD assets, dedicated under CC0 1.0 Universal.
+Not authentic machine CAD. No manufacturing or engineering certification.
+Third-party software retains its own license.

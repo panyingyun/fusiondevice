@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "device": "magnetic-mirror",
+  "asset": "structural.glb",
+  "format": "glTF 2.0",
+  "generator": "FreeCAD 1.1 / tools/cad/build_linear.py",
+  "units": "metres",
+  "upAxis": "Y",
+  "provenance": "Original parametric educational CAD; not authentic CAD of any real reactor.",
+  "license": "CC0-1.0",
+  "sourceFiles": [
+    "source-assets/magnetic-mirror/educational-magnetic-mirror.FCStd",
+    "source-assets/magnetic-mirror/educational-magnetic-mirror.step"
+  ],
+  "categories": [
+    "vessel",
+    "solenoid",
+    "mirror",
+    "expander",
+    "injector",
+    "supports"
+  ],
+  "cutaway": {
+    "type": "longitudinal-half-section",
+    "axis": "X",
+    "azimuthDegrees": [
+      0,
+      180
+    ],
+    "affects": "hardware only; exhaust paths stay open"
+  },
+  "parts": 136,
+  "triangles": 41080,
+  "bytes": 813780
+}

@@ -1,0 +1,27 @@
+import { progressOf,ratioOf,thetaFromProgress,phaseAt,lossAngleDegrees } from './physics.js';
+export const content={
+  id:'magnetic-mirror',
+  meta:{pageTitle:'Magnetic Mirror 磁镜 · 交互式原理图',fig:'FIG. 03',caption:'AXISYMMETRIC MIRROR / GDT-TYPE',
+    title:'<em>Magnetic Mirror</em> 磁镜',lede:'两端强场让粒子减速折返；损失锥决定哪些粒子能逃出去。',
+    titleBlock:{title:'轴对称磁镜 · GDT 式',dwg:'MIR-003',scale:'原理示意 / 非比例'},layout:'figure',
+    alt:'线性轴对称磁镜：中央弱场、两端强场、开放磁力线、膨胀端室和红蓝试探粒子'},
+  cycle:720,start:60,progress:progressOf,thetaFromProgress,phaseAt,phaseSamples:[0,60,360],bounds:()=>[0,30,210],
+  chartSegments:[[0,30,0],[30,210,1],[210,510,2],[510,690,1],[690,720,0]],
+  phases:[
+    {name:'弱镜比 · 端损失大',nick:'R = 2',list:'弱镜比',short:'WEAK',key:'宽损失锥',color:'#d65a43',
+      text:'R = 2 时损失锥半角为 45°。小投掷角的红色粒子穿过镜端，沿开放磁力线进入端室；大投掷角的蓝色粒子先减速、再折返。'},
+    {name:'中等镜比 · 反射增多',nick:'R = 10',list:'中等镜比',short:'MEDIUM',key:'反射增强',color:'#4e819a',
+      text:'R = 10 时 θc ≈ 18.4°。更多试探粒子满足反射条件；沿强场方向，W⊥ 增大、W∥ 减小，转向点处平行速度连续降至零。'},
+    {name:'高镜比 · 轴向约束改善',nick:'R = 50',list:'强镜比',short:'STRONG',key:'窄损失锥',color:'#008b98',
+      text:'R = 50 时 θc ≈ 8.1°，仍有小角度粒子逃逸。橙色亮斑强调 45° 快离子的转向区；它们是重要反应区的示意，不是反应率计算。端损失仍限制简单磁镜性能。'},
+  ],
+  instances:{count:1,label:'Magnetic mirror',short:'MIR',offset:[0]},
+  driver:{input:.5,inputLabel:'镜比扫描速率',inputHint:'R 扫描为静态工况对比，不模拟线圈感应电场。',target:x=>6+12*x,start:12,degPerSec:x=>x,inputFormat:x=>`${Math.round(6+12*x)}°/s`,inertia:2},
+  speeds:[2,1,.5],speed:1,
+  gauge:{max:50,minor:2,major:10,label:'MIRROR RATIO',unit:'R = Bm / B0',value:s=>ratioOf(s.theta),readout:v=>v.toFixed(1)},
+  plot:{label:'镜比增大，损失锥收缩',x:phi=>progressOf(phi),y:phi=>lossAngleDegrees(ratioOf(phi)),yUnit:'θc / deg',xTicks:['R = 2','镜比','R = 50'],yMin:48},
+  chart:{label:'镜比往复扫描',note:'R = 2→50→2；试探轨迹按当前固定 R 计算，不代表实际升场过程。',markers:[{at:60,kind:'tick'},{at:360,kind:'tick'}]},
+  layers:[{key:'lossCone',label:'损失锥（速度空间）',on:true},{key:'particles',label:'试探粒子',on:true},{key:'nbi',label:'中性束',on:true},{key:'field',label:'磁力线',on:true}],
+  view:{target:[0,0,0],dir:[2.2,2.5,10],radius:8,radiusFigure:2.45,radiusCompact:7.2,minDist:8,maxDist:120,box:[[-6.5,-1.8,-1.8],[6.5,1.8,1.8]]},
+  compactCallouts:[1,2,3,4,5,6,7,9],
+};

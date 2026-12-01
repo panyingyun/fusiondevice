@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "device": "tokamak",
+  "asset": "structural.glb",
+  "format": "glTF 2.0",
+  "generator": "FreeCAD 1.1 / tools/cad/build_tokamak.py",
+  "units": "metres",
+  "upAxis": "Y",
+  "provenance": "Original parametric educational CAD; not authentic CAD of any real reactor.",
+  "license": "CC0-1.0",
+  "sourceFiles": [
+    "source-assets/tokamak/educational-tokamak.FCStd",
+    "source-assets/tokamak/educational-tokamak.step"
+  ],
+  "categories": [
+    "tf",
+    "cs",
+    "pf",
+    "vessel",
+    "divertor",
+    "ports",
+    "supports"
+  ],
+  "cutaway": {
+    "type": "pre-segmented-sector",
+    "azimuthDegrees": [
+      20,
+      100
+    ],
+    "affects": "hardware only"
+  },
+  "parts": 198,
+  "triangles": 101436,
+  "bytes": 1931092
+}

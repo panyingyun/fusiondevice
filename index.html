@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/svg+xml" href="assets/frc-mark.svg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FRC 场反位形 · 交互式原理图</title>
+<meta name="description" content="聚变装置交互式 3D 原理图：FRC 场反位形、磁场反向与等离子体约束。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles/inkworks.css">
+<link rel="stylesheet" href="styles/figure.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<!-- Select a registered device with ?device=frc (?m=frc remains supported). -->
+<body data-mechanism="frc" data-layout="figure">
+  <noscript><p class="nojs">This drawing needs JavaScript to run the 3D model.</p></noscript>
+  <script type="module" src="src/app/main.js"></script>
+</body>
+</html>
+

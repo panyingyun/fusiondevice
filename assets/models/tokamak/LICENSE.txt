@@ -1,0 +1,12 @@
+﻿Original educational Tokamak CAD assets
+
+SPDX-License-Identifier: CC0-1.0
+
+The project dedicates the original educational tokamak .FCStd, .step and .glb
+assets in this directory and source-assets/tokamak to the public domain under
+the Creative Commons CC0 1.0 Universal dedication.
+
+These assets are illustrative, not authentic CAD from a real fusion facility.
+No real-machine dimensions, tolerances, engineering certification or suitability
+for manufacture are provided. Third-party software is not relicensed by this
+notice; Three.js retains its upstream MIT license in vendor/three/LICENSE.

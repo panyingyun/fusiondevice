@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "device": "stellarator",
+  "asset": "structural.glb",
+  "format": "glTF 2.0",
+  "generator": "FreeCAD 1.1 / tools/cad/build_stellarator.py",
+  "units": "metres",
+  "upAxis": "Y",
+  "provenance": "Original parametric educational CAD; not authentic CAD of any real reactor.",
+  "license": "CC0-1.0",
+  "sourceFiles": [
+    "source-assets/stellarator/educational-stellarator.FCStd",
+    "source-assets/stellarator/educational-stellarator.step"
+  ],
+  "categories": [
+    "modular",
+    "auxiliary",
+    "cryostat",
+    "supports"
+  ],
+  "cutaway": {
+    "type": "removable-inspection-panels",
+    "affects": "upper cryostat and front modular coils only"
+  },
+  "parts": 135,
+  "triangles": 118658,
+  "bytes": 2211540,
+  "referenceIota": 1,
+  "displayDeformation": "Continuous educational coil-centreline morph; actual machine coils do not bend."
+}
